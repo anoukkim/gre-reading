@@ -1,1 +1,26 @@
-{"name":"GRE writing: daily shadow","short_name":"GRE Shadow","start_url":"./","display":"standalone","background_color":"#0c1640","theme_color":"#0c1640","icons":[]}
+{
+ "name": "GRE writing: daily shadow",
+ "short_name": "GRE Shadow",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#171614",
+ "theme_color": "#171614",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
