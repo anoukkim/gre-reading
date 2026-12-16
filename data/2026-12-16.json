@@ -21,7 +21,7 @@
     {"role": "thesis", "note": "The turn: “Yet…” introduces the writer’s real position. This is a GRE-style qualified thesis.", "paras": [
       "Yet it may be how we use AI that’s the problem, rather than the fact we do it at all. Generally, relying on external sources is fine – we do this constantly. But it’s important to remain in control of what we choose to offload, and why."
     ]},
-    {"role": "reason", "n": 1, "head": "How do we even know things?", "note": "relying on others is normal and healthy, if it scaffolds rather than replaces thinking.", "paras": [
+    {"role": "reason", "n": 1, "head": "How do we even know things?", "note": "Relying on others is normal and healthy, if it scaffolds rather than replaces thinking.", "paras": [
       "We all constantly rely on each other’s knowledge to function as a society. Doctors provide medical information, engineers are in charge of construction, financial advisers give investment tips, and so on.",
       "All this spread of expertise provides each of us with more knowledge than we can individually hold. In other words, we constantly balance offloading (letting someone else do the thinking) with scaffolding (relying on external knowledge sources to enrich our own thinking)."
     ]},
@@ -30,7 +30,7 @@
       "Crucially, we also don’t offload all thinking tasks to one specific person. Instead, we carefully consider the person’s trust and expertise before accepting their advice, tools or support. We also check how the new information fits in with what we already know.",
       "As our knowledge grows in a certain area, we rely less on outside support, just as a student relies on a teacher until they learn enough to stand on their own."
     ]},
-    {"role": "reason", "n": 2, "head": "It’s not just our brains doing the work", "note": "how thinking works explains why careless offloading hurts.", "paras": [
+    {"role": "reason", "n": 2, "head": "It’s not just our brains doing the work", "note": "How thinking works explains why careless offloading hurts.", "paras": [
       "Cognition (our thinking skills) is the central concept in all of this. Our minds engage in three fundamental tasks: encoding information (taking it in so the brain can parse it), storing information, and retrieving information.",
       "Cognition relies on how well these three mental tasks work together. When we’re overwhelmed with information, distributing tasks to outside sources lessens that mental effort.",
       "Research shows when our attention is strained, our minds focus more on encoding information while sacrificing storage and retrieval, which are more taxing.",
@@ -40,7 +40,7 @@
     {"role": "example", "note": "For reason 2: history knowledge helps us read the present.", "paras": [
       "And the more knowledge we hold, the greater our capacity to encode and critically interpret new information. For example, knowledge of Hitler and Mussolini in the context of the second world war helps us to better understand the modern dangers of dictatorship."
     ]},
-    {"role": "conclusion", "head": "Hard work can be rewarding", "note": "restates the thesis as advice, with a memorable analogy and a final line.", "paras": [
+    {"role": "conclusion", "head": "Hard work can be rewarding", "note": "Restates the thesis as advice, with a memorable analogy and a final line.", "paras": [
       "To restore balance, we need to perform the more difficult cognitive tasks ourselves, not just offload them whenever it’s convenient.",
       "The faster and easier option isn’t always the best – just like choosing to walk to your friend’s place provides better exercise for your body and mind than driving there does.",
       "Sometimes hard work can be rewarding. When faced with using AI tools, you can either choose to control them, or let them control you.",
