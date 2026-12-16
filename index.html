@@ -4,36 +4,41 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>GRE writing: daily shadow</title>
-<meta name="theme-color" content="#0c1640">
+<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f5efe3" media="(prefers-color-scheme: light)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.json">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;
---bg:#0c1640;--band:#0a1236;--on:#fff;--onm:#aab6e6;--card:#161c33;--ink:#eceef6;--mute:#9aa1b8;--line:#262d47;
---intro:#8fb4ff;--thesis:#ffd84d;--reason:#38c584;--example:#5fd3e0;--counter:#ff7a8f;--conclusion:#c49bff}
+:root{color-scheme:light dark;
+--bg:light-dark(#f5efe3,#171614);--band:light-dark(#ece4d4,#1f1d1a);--on:light-dark(#2b2722,#ece6da);--onm:light-dark(#6b6358,#b3ab9e);
+--card:light-dark(#fbf7ef,#211f1c);--ink:light-dark(#2b2722,#e6e0d4);--mute:light-dark(#7d7468,#958d81);--line:light-dark(#ddd3c1,#33302b);
+--field:light-dark(#fffdf8,#1a1917);--acc:light-dark(#9a5b13,#e0a85a);--accon:light-dark(#fff,#1a1712);
+--intro:light-dark(#3d6fb0,#86a8d6);--thesis:light-dark(#b07d10,#e0b45a);--reason:light-dark(#3f8a5a,#7fbf92);--example:light-dark(#2f8a8f,#77b9bc);--counter:light-dark(#b2505f,#d98a95);--conclusion:light-dark(#7a5bb0,#ad95d6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--on);font:16px/1.55 Inter,system-ui,sans-serif;min-height:100vh;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 button{font:inherit;cursor:pointer;border:0;border-radius:12px;min-height:44px;padding:0 16px;color:inherit;background:transparent}
-button:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--thesis);outline-offset:2px}
-a{color:var(--intro)}
+button:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+a{color:var(--acc)}
 .wrap{max-width:720px;margin:0 auto;padding:0 16px}
 header{padding:calc(14px + env(safe-area-inset-top)) 0 6px}
-.kicker{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--onm)}
+.kicker{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--onm)}
+.theme{min-height:32px;padding:0 10px;font-size:13px;border:1px solid var(--line);color:var(--onm)}
+.size{display:flex;gap:4px}
 h1{font:700 22px/1.2 Literata,Georgia,serif;margin:6px 0 4px}
 .by{font-size:13px;color:var(--mute)}
 .tabs{position:fixed;left:0;right:0;bottom:0;background:var(--band);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:4px;z-index:5}
 .tabs button{flex:1;max-width:170px;font-size:14px;font-weight:600;color:var(--onm);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:4px}
 .tabs button span{font-size:18px;line-height:1}
-.tabs button[aria-selected=true]{background:var(--on);color:#0c1640}
+.tabs button[aria-selected=true]{background:var(--acc);color:var(--accon)}
 .view{display:none;padding-top:8px}.view.on{display:block}
-.passage p{font:400 18px/1.7 Literata,Georgia,serif;margin:0 0 14px;color:var(--ink)}
+.passage p{font:400 var(--fs,18px)/1.75 Literata,Georgia,serif;margin:0 0 14px;color:var(--ink)}
 .passage h3{font:600 13px/1.3 Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:22px 0 8px}
 .blk{border-left:4px solid var(--c);padding:2px 0 2px 12px;margin:0 0 16px}
-.chip{display:inline-flex;gap:6px;align-items:center;font:600 12px/1 Inter,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#0c1640;background:var(--c);border-radius:99px;padding:5px 9px;margin:4px 0 6px}
+.chip{display:inline-flex;gap:6px;align-items:center;font:600 12px/1 Inter,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--accon);background:var(--c);border-radius:99px;padding:5px 9px;margin:4px 0 6px}
 .note{font-size:14px;color:var(--onm);margin:0 0 10px}
 .plain .chip,.plain .note{display:none}.plain .blk{border-color:transparent;padding-left:0}
 .map{background:var(--card);border-radius:12px;padding:12px 14px;margin:4px 0 16px}
@@ -51,7 +56,7 @@ h1{font:700 22px/1.2 Literata,Georgia,serif;margin:6px 0 4px}
 .model{font:400 18px/1.6 Literata,Georgia,serif;margin:0 0 6px}
 .why{font-size:13px;color:var(--mute);margin:0 0 10px}
 .model .ok{color:var(--reason)}.model .bad{color:var(--counter);text-decoration:underline}.model .todo{opacity:.55}
-textarea{width:100%;min-height:96px;resize:vertical;background:#0f1530;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:16px/1.5 Literata,Georgia,serif}
+textarea{width:100%;min-height:96px;resize:vertical;background:var(--field);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:16px/1.5 Literata,Georgia,serif}
 .row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;font-size:13px;color:var(--mute)}
 .row button{min-height:36px;font-size:13px;border:1px solid var(--line);color:var(--onm)}
 .done{color:var(--reason);font-weight:600}
@@ -60,7 +65,7 @@ textarea{width:100%;min-height:96px;resize:vertical;background:#0f1530;color:var
 .task{font-size:14px;color:var(--onm);margin:0 0 12px}
 .list a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border-radius:12px;padding:12px 14px;margin:0 0 10px}
 .list a small{display:block;color:var(--mute);font-size:12px;margin-bottom:2px}
-.list a.cur{outline:2px solid var(--on)}
+.list a.cur{outline:2px solid var(--acc)}
 .list .tick{color:var(--reason);float:right}
 .credit{font-size:12px;color:var(--mute);margin:18px 0 8px}
 .shape{font-size:14px;color:var(--onm)}
@@ -71,7 +76,8 @@ textarea{width:100%;min-height:96px;resize:vertical;background:#0f1530;color:var
 <body>
 <div class="wrap">
 <header>
-  <div class="kicker"><span id="kDate"></span><span id="kMeta"></span></div>
+  <div class="kicker"><span id="kDate"></span><span class="size"><button class="theme" id="fs" aria-label="Text size">A±</button><button class="theme" id="theme">Auto</button></span></div>
+  <div class="kicker" style="margin-top:4px"><span id="kMeta"></span></div>
   <h1 id="title">Loading…</h1>
   <div class="by" id="by"></div>
 </header>
@@ -107,6 +113,7 @@ textarea{width:100%;min-height:96px;resize:vertical;background:#0f1530;color:var
   <button role="tab" data-v="days" aria-selected="false"><span>🗓️</span>Days</button>
 </nav>
 <script>
+{const t=localStorage.getItem('grw:theme');if(t)document.documentElement.dataset.theme=JSON.parse(t);const f=localStorage.getItem('grw:fs');if(f)document.documentElement.style.setProperty('--fs',JSON.parse(f)+'px')}
 const ROLES={intro:'Intro',thesis:'Thesis',reason:'Reason',example:'Example',counter:'Other side',conclusion:'Conclusion'};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -162,6 +169,10 @@ async function load(){
   if(!pick){$('title').textContent='No passages yet';return}
   day=await (await fetch(`data/${pick.date}.json`,{cache:'no-cache'})).json();render();go('read');
 }
+const TH=['auto','dark','light'],TN={auto:'Auto',dark:'Night',light:'Paper'};
+function setTheme(t){if(t==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=t;store.set('theme',t);$('theme').textContent=TN[t]}
+setTheme(store.get('theme','auto'));$('theme').onclick=()=>setTheme(TH[(TH.indexOf(store.get('theme','auto'))+1)%3]);
+$('fs').onclick=()=>{const S=[16,18,20,22];const f=S[(S.indexOf(store.get('fs',18))+1)%S.length];store.set('fs',f);document.documentElement.style.setProperty('--fs',f+'px')};
 addEventListener('hashchange',load);load();
 </script>
 </body>
