@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-16",
+  "theme": "Technology",
+  "title": "It’s tempting to offload your thinking to AI. Cognitive science shows why that’s a bad idea",
+  "author": "Misia Temler, University of Sydney",
+  "source": "The Conversation",
+  "url": "https://theconversation.com/its-tempting-to-offload-your-thinking-to-ai-cognitive-science-shows-why-thats-a-bad-idea-276766",
+  "license": "CC BY-ND 4.0",
+  "published": "2026-03-09",
+  "words": 854,
+  "thesis": "Relying on AI isn't the problem in itself; how we use it is. Stay in control of what you hand off, and why.",
+  "blocks": [
+    {"role": "intro", "note": "Hook: sets up the situation everyone recognizes.", "paras": [
+      "With so many artificial intelligence (AI) products on offer now, it’s increasingly tempting to offload difficult thinking tasks to chatbots, agents and other tools.",
+      "As we chart this new technological terrain, more and more we’re exposed to vast amounts of information and highly sophisticated software that offers to do the thinking for us. In just a few seconds, tools such as ChatGPT, Claude or Gemini can draft your emails, generate a caring birthday message for a friend, or even summarise the plot of that novel you haven’t gotten around to reading."
+    ]},
+    {"role": "counter", "note": "States the opposing fear first and grants it some truth, with evidence.", "paras": [
+      "Such increased offloading has raised the fear that people will become overly reliant on AI. This could have unintended consequences, such as eroding our critical thinking skills and declining our overall cognitive ability.",
+      "This fear is not unfounded. Research from our lab suggests the online environment exploits our cognitive tendencies – individual differences in how we think, perceive, pay attention and remember. In turn, some people end up taking more mental shortcuts and only engaging with information superficially. Other studies have linked high AI use to increased laziness, anxiety, lower critical engagement and feelings of dependence."
+    ]},
+    {"role": "thesis", "note": "The turn: “Yet…” introduces the writer’s real position. This is a GRE-style qualified thesis.", "paras": [
+      "Yet it may be how we use AI that’s the problem, rather than the fact we do it at all. Generally, relying on external sources is fine – we do this constantly. But it’s important to remain in control of what we choose to offload, and why."
+    ]},
+    {"role": "reason", "n": 1, "head": "How do we even know things?", "note": "relying on others is normal and healthy, if it scaffolds rather than replaces thinking.", "paras": [
+      "We all constantly rely on each other’s knowledge to function as a society. Doctors provide medical information, engineers are in charge of construction, financial advisers give investment tips, and so on.",
+      "All this spread of expertise provides each of us with more knowledge than we can individually hold. In other words, we constantly balance offloading (letting someone else do the thinking) with scaffolding (relying on external knowledge sources to enrich our own thinking)."
+    ]},
+    {"role": "example", "note": "For reason 1: the teacher and student.", "paras": [
+      "Scaffolding often happens when we learn. For example, a teacher doesn’t write an essay for their student – instead, they provide feedback so the student can connect, integrate, and grow their knowledge base.",
+      "Crucially, we also don’t offload all thinking tasks to one specific person. Instead, we carefully consider the person’s trust and expertise before accepting their advice, tools or support. We also check how the new information fits in with what we already know.",
+      "As our knowledge grows in a certain area, we rely less on outside support, just as a student relies on a teacher until they learn enough to stand on their own."
+    ]},
+    {"role": "reason", "n": 2, "head": "It’s not just our brains doing the work", "note": "how thinking works explains why careless offloading hurts.", "paras": [
+      "Cognition (our thinking skills) is the central concept in all of this. Our minds engage in three fundamental tasks: encoding information (taking it in so the brain can parse it), storing information, and retrieving information.",
+      "Cognition relies on how well these three mental tasks work together. When we’re overwhelmed with information, distributing tasks to outside sources lessens that mental effort.",
+      "Research shows when our attention is strained, our minds focus more on encoding information while sacrificing storage and retrieval, which are more taxing.",
+      "Intuitively, it’s easy to assume all our cognition just happens in the brain. But our cognitive processes are sometimes extended to things in the environment. These external sources can be people, physical objects and digital tools. A diary is an extension of your mind if you use it to retrieve memories you’ve written down.",
+      "However, flippantly offloading your knowledge acquisition and storage to external sources – such as asking ChatGPT any question that pops in your mind – can have an impact on your critical thinking skills. This is because acquired knowledge actively interacts with newly encoded information in our minds: we convert information we come across in a way that makes sense to us."
+    ]},
+    {"role": "example", "note": "For reason 2: history knowledge helps us read the present.", "paras": [
+      "And the more knowledge we hold, the greater our capacity to encode and critically interpret new information. For example, knowledge of Hitler and Mussolini in the context of the second world war helps us to better understand the modern dangers of dictatorship."
+    ]},
+    {"role": "conclusion", "head": "Hard work can be rewarding", "note": "restates the thesis as advice, with a memorable analogy and a final line.", "paras": [
+      "To restore balance, we need to perform the more difficult cognitive tasks ourselves, not just offload them whenever it’s convenient.",
+      "The faster and easier option isn’t always the best – just like choosing to walk to your friend’s place provides better exercise for your body and mind than driving there does.",
+      "Sometimes hard work can be rewarding. When faced with using AI tools, you can either choose to control them, or let them control you.",
+      "One way to balance your relationship with AI tools is to use reflective practices. Ask yourself: how do you feel after using AI? Do you feel proud and satisfied, or do you feel more anxious and more overwhelmed? Have you replaced or scaffolded your cognition today? What tasks can you do to expand your mental capabilities tomorrow?",
+      "For a successful relationship with AI, we need to exercise all our mental skills – otherwise we really do risk losing them.",
+      "This may not always be easy, but it remains in our control."
+    ]}
+  ],
+  "shadow": [
+    {"text": "This fear is not unfounded.", "why": "Grant the other side in five words, then turn."},
+    {"text": "Yet it may be how we use AI that’s the problem, rather than the fact we do it at all.", "why": "Qualified thesis: “it’s how, not whether.” Reuse: “Yet it may be how we use X that matters, rather than…”"},
+    {"text": "For example, a teacher doesn’t write an essay for their student – instead, they provide feedback so the student can connect, integrate, and grow their knowledge base.", "why": "A clean example sentence: “For example, X doesn’t A – instead, it B.”"},
+    {"text": "The faster and easier option isn’t always the best – just like choosing to walk to your friend’s place provides better exercise for your body and mind than driving there does.", "why": "Analogy that makes an abstract point concrete."}
+  ],
+  "prompt": "As people rely more and more on technology to solve problems, the ability of humans to think for themselves will surely deteriorate.",
+  "prompt_task": "Write a response in which you discuss the extent to which you agree or disagree with the statement and explain your reasoning for the position you take. In developing and supporting your position, you should consider ways in which the statement might or might not hold true and explain how these considerations shape your position.",
+  "prompt_source": "ETS sample Issue task",
+  "drill": "Write an intro (2–3 sentences ending in a qualified thesis) and one body paragraph with a specific example. 15 minutes.",
+  "extra": [{"label": "ETS score-6 essay on this prompt (PDF)", "url": "https://www.ets.org/content/dam/ets-org/pdfs/gre/sample-issue-task.pdf"}]
+}

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GRE writing: daily shadow</title>
+<meta name="theme-color" content="#0c1640">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;
+--bg:#0c1640;--band:#0a1236;--on:#fff;--onm:#aab6e6;--card:#161c33;--ink:#eceef6;--mute:#9aa1b8;--line:#262d47;
+--intro:#8fb4ff;--thesis:#ffd84d;--reason:#38c584;--example:#5fd3e0;--counter:#ff7a8f;--conclusion:#c49bff}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--on);font:16px/1.55 Inter,system-ui,sans-serif;min-height:100vh;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;min-height:44px;padding:0 16px;color:inherit;background:transparent}
+button:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--thesis);outline-offset:2px}
+a{color:var(--intro)}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+header{padding:calc(14px + env(safe-area-inset-top)) 0 6px}
+.kicker{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--onm)}
+h1{font:700 22px/1.2 Literata,Georgia,serif;margin:6px 0 4px}
+.by{font-size:13px;color:var(--mute)}
+.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--band);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:4px;z-index:5}
+.tabs button{flex:1;max-width:170px;font-size:14px;font-weight:600;color:var(--onm);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:4px}
+.tabs button span{font-size:18px;line-height:1}
+.tabs button[aria-selected=true]{background:var(--on);color:#0c1640}
+.view{display:none;padding-top:8px}.view.on{display:block}
+.passage p{font:400 18px/1.7 Literata,Georgia,serif;margin:0 0 14px;color:var(--ink)}
+.passage h3{font:600 13px/1.3 Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:22px 0 8px}
+.blk{border-left:4px solid var(--c);padding:2px 0 2px 12px;margin:0 0 16px}
+.chip{display:inline-flex;gap:6px;align-items:center;font:600 12px/1 Inter,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#0c1640;background:var(--c);border-radius:99px;padding:5px 9px;margin:4px 0 6px}
+.note{font-size:14px;color:var(--onm);margin:0 0 10px}
+.plain .chip,.plain .note{display:none}.plain .blk{border-color:transparent;padding-left:0}
+.map{background:var(--card);border-radius:12px;padding:12px 14px;margin:4px 0 16px}
+.map ol{margin:6px 0 0;padding:0;list-style:none}
+.map li{display:flex;gap:10px;align-items:flex-start;padding:5px 0;font-size:14px;color:var(--ink);border-top:1px solid var(--line)}
+.map li:first-child{border-top:0}
+.map li i{flex:none;width:10px;height:10px;border-radius:50%;background:var(--c);margin-top:6px}
+.map li button{min-height:0;padding:0;text-align:left;border-radius:4px;font-size:14px}
+.map b{color:var(--on)}
+.thesis{background:var(--card);border-left:4px solid var(--thesis);border-radius:0 12px 12px 0;padding:10px 14px;margin:0 0 14px;font:500 16px/1.5 Literata,Georgia,serif;color:var(--ink)}
+.toggle{display:flex;justify-content:flex-end;margin:-4px 0 6px}
+.toggle button{font-size:13px;color:var(--onm);min-height:36px;padding:0 10px;border:1px solid var(--line)}
+.card{background:var(--card);color:var(--ink);border-radius:12px;padding:14px;margin:0 0 14px}
+.card h2{font:600 13px/1.3 Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:0 0 8px}
+.model{font:400 18px/1.6 Literata,Georgia,serif;margin:0 0 6px}
+.why{font-size:13px;color:var(--mute);margin:0 0 10px}
+.model .ok{color:var(--reason)}.model .bad{color:var(--counter);text-decoration:underline}.model .todo{opacity:.55}
+textarea{width:100%;min-height:96px;resize:vertical;background:#0f1530;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:16px/1.5 Literata,Georgia,serif}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;font-size:13px;color:var(--mute)}
+.row button{min-height:36px;font-size:13px;border:1px solid var(--line);color:var(--onm)}
+.done{color:var(--reason);font-weight:600}
+.hide .model{filter:blur(6px)}
+.prompt{font:500 17px/1.5 Literata,Georgia,serif;margin:0 0 8px}
+.task{font-size:14px;color:var(--onm);margin:0 0 12px}
+.list a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border-radius:12px;padding:12px 14px;margin:0 0 10px}
+.list a small{display:block;color:var(--mute);font-size:12px;margin-bottom:2px}
+.list a.cur{outline:2px solid var(--on)}
+.list .tick{color:var(--reason);float:right}
+.credit{font-size:12px;color:var(--mute);margin:18px 0 8px}
+.shape{font-size:14px;color:var(--onm)}
+.shape ol{padding-left:20px;margin:6px 0}
+.empty{color:var(--onm);padding:40px 0;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker"><span id="kDate"></span><span id="kMeta"></span></div>
+  <h1 id="title">Loading…</h1>
+  <div class="by" id="by"></div>
+</header>
+<main>
+  <section class="view on" id="v-read" aria-label="Read">
+    <div class="toggle"><button id="labels" aria-pressed="true">Hide structure</button></div>
+    <div class="map" id="map"></div>
+    <div class="passage" id="passage"></div>
+    <p class="credit" id="credit"></p>
+  </section>
+  <section class="view" id="v-shadow" aria-label="Shadow">
+    <p class="note">Read each sentence, then type it from memory. Green means it matches; red shows where you slipped. Tap “Peek” to blur or show it.</p>
+    <div id="shadow"></div>
+  </section>
+  <section class="view" id="v-write" aria-label="Write">
+    <div class="card"><h2>Today’s prompt</h2><p class="prompt" id="prompt"></p><p class="task" id="ptask"></p>
+      <div class="shape"><b>Drill:</b> <span id="drill"></span></div></div>
+    <div class="card"><h2>Your draft</h2><textarea id="draft" placeholder="Intro ending in your thesis, then one body paragraph with a specific example…" style="min-height:220px"></textarea>
+      <div class="row"><span id="wc">0 words</span><span>Saved on this phone</span></div></div>
+    <div class="card shape"><h2>The GRE essay shape</h2>One task, 30 minutes, aim for about 450–600 words:
+      <ol><li>Intro: context, then your clear (often qualified) position</li><li>Reason 1 + a specific example</li><li>Reason 2 + a specific example</li><li>The other side, and why your view still holds</li><li>Short conclusion</li></ol>
+      <div id="extra"></div></div>
+  </section>
+  <section class="view" id="v-days" aria-label="All days">
+    <div class="list" id="days"></div>
+  </section>
+</main>
+</div>
+<nav class="tabs" role="tablist">
+  <button role="tab" data-v="read" aria-selected="true"><span>📖</span>Read</button>
+  <button role="tab" data-v="shadow" aria-selected="false"><span>✍️</span>Shadow</button>
+  <button role="tab" data-v="write" aria-selected="false"><span>📝</span>Write</button>
+  <button role="tab" data-v="days" aria-selected="false"><span>🗓️</span>Days</button>
+</nav>
+<script>
+const ROLES={intro:'Intro',thesis:'Thesis',reason:'Reason',example:'Example',counter:'Other side',conclusion:'Conclusion'};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('grw:'+k))??d}catch{return d}},set(k,v){localStorage.setItem('grw:'+k,JSON.stringify(v))}};
+let index=[],day=null;
+
+function go(v){for(const b of document.querySelectorAll('.tabs button'))b.setAttribute('aria-selected',b.dataset.v===v);
+  for(const s of document.querySelectorAll('.view'))s.classList.toggle('on',s.id==='v-'+v);scrollTo(0,0)}
+for(const b of document.querySelectorAll('.tabs button'))b.onclick=()=>go(b.dataset.v);
+
+const showLabels=()=>store.get('labels',true);
+function applyLabels(){const on=showLabels();$('passage').classList.toggle('plain',!on);$('map').hidden=!on;
+  $('labels').textContent=on?'Hide structure':'Show structure';$('labels').setAttribute('aria-pressed',on)}
+$('labels').onclick=()=>{store.set('labels',!showLabels());applyLabels()};
+
+function label(b){return ROLES[b.role]+(b.n?' '+b.n:'')}
+function render(){
+  const d=day;
+  $('kDate').textContent=new Date(d.date+'T00:00:00').toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
+  $('kMeta').textContent=`${d.theme} · ${d.words} words · ~${Math.max(1,Math.round(d.words/200))} min`;
+  $('title').textContent=d.title;$('by').textContent=`${d.author} · ${d.source}`;
+  let map=`<div class="note" style="margin:0"><b>Skeleton</b>, tap to jump</div>`;
+  if(d.thesis)map+=`<div class="thesis" style="margin:8px 0">${esc(d.thesis)}</div>`;
+  map+='<ol>'+d.blocks.map((b,i)=>`<li style="--c:var(--${b.role})"><i></i><button data-j="${i}"><b>${label(b)}:</b> ${esc(b.note)}</button></li>`).join('')+'</ol>';
+  $('map').innerHTML=map;
+  $('passage').innerHTML=d.blocks.map((b,i)=>(b.head?`<h3>${esc(b.head)}</h3>`:'')+
+    `<div class="blk" id="b${i}" style="--c:var(--${b.role})"><span class="chip">${label(b)}</span><p class="note">${esc(b.note)}</p>${b.paras.map(p=>`<p>${esc(p)}</p>`).join('')}</div>`).join('');
+  for(const btn of $('map').querySelectorAll('button'))btn.onclick=()=>$('b'+btn.dataset.j).scrollIntoView({behavior:'smooth',block:'start'});
+  $('credit').innerHTML=`Republished from <a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.source)}</a> under ${esc(d.license)}. Article text unchanged; structure labels added alongside.`;
+  applyLabels();
+  // shadow
+  $('shadow').innerHTML=d.shadow.map((s,i)=>`<div class="card" id="s${i}"><p class="model" id="m${i}"></p><p class="why">${esc(s.why)}</p>
+    <textarea id="t${i}" rows="3" placeholder="Type it here…"></textarea><div class="row"><span id="st${i}"></span><button data-p="${i}">Peek</button></div></div>`).join('');
+  d.shadow.forEach((s,i)=>{const t=$('t'+i);t.value=store.get(`sh:${d.date}:${i}`,'');t.oninput=()=>{store.set(`sh:${d.date}:${i}`,t.value);check(i)};check(i)});
+  for(const b of $('shadow').querySelectorAll('[data-p]'))b.onclick=()=>$('s'+b.dataset.p).classList.toggle('hide');
+  // write
+  $('prompt').textContent=d.prompt;$('ptask').textContent=d.prompt_task;$('drill').textContent=d.drill;
+  const dr=$('draft');dr.value=store.get('draft:'+d.date,'');const wc=()=>{const n=(dr.value.match(/\S+/g)||[]).length;$('wc').textContent=n+' words'};
+  dr.oninput=()=>{store.set('draft:'+d.date,dr.value);wc();mark()};wc();
+  $('extra').innerHTML=(d.extra||[]).map(x=>`<p style="margin:8px 0 0"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a></p>`).join('');
+  renderDays();
+}
+const norm=w=>w.toLowerCase().replace(/[’']/g,"'").replace(/[^\p{L}\p{N}']/gu,'');
+function check(i){const model=day.shadow[i].text.split(/\s+/),typed=$('t'+i).value.split(/\s+/).filter(Boolean);
+  let html='',good=0;model.forEach((w,k)=>{let c='todo';if(k<typed.length){c=norm(typed[k])===norm(w)?'ok':'bad';if(c==='ok')good++}html+=`<span class="${c}">${esc(w)}</span> `});
+  $('m'+i).innerHTML=html;const full=good===model.length;$('st'+i).innerHTML=full?'<span class="done">✓ Matched</span>':`${good}/${model.length} words`;if(full)mark()}
+function mark(){const d=store.get('done',{});if(!d[day.date]){d[day.date]=1;store.set('done',d);renderDays()}}
+function renderDays(){const done=store.get('done',{});
+  $('days').innerHTML=index.map(x=>`<a href="#${x.date}" class="${day&&x.date===day.date?'cur':''}">${done[x.date]?'<span class="tick">✓</span>':''}<small>${x.date} · ${esc(x.theme)}</small>${esc(x.title)}</a>`).join('')||'<p class="empty">No days yet.</p>'}
+async function load(){
+  index=await (await fetch('data/index.json',{cache:'no-cache'})).json();index.sort((a,b)=>b.date.localeCompare(a.date));
+  const want=location.hash.slice(1),pick=index.find(x=>x.date===want)||index[0];
+  if(!pick){$('title').textContent='No passages yet';return}
+  day=await (await fetch(`data/${pick.date}.json`,{cache:'no-cache'})).json();render();go('read');
+}
+addEventListener('hashchange',load);load();
+</script>
+</body>
+</html>
