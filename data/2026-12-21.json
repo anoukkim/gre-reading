@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-21",
+ "theme": "Leadership",
+ "title": "Why being humble can make you a better leader",
+ "author": "Elsa T. Chan (University of Sussex) and David Hekman (University of Colorado Boulder)",
+ "source": "The Conversation",
+ "url": "https://theconversation.com/why-being-humble-can-make-you-a-better-leader-227265",
+ "license": "CC BY-ND 4.0",
+ "published": "2024-04-17",
+ "words": 861,
+ "thesis": "Humble leaders rise more steadily than arrogant ones, because helping others grow builds their own status.",
+ "blocks": [
+  {
+   "role": "intro",
+   "note": "Hook: a famous counter-example (the Wolf of Wall Street), then a quick turn to the thesis.",
+   "paras": [
+    "When we consider how leaders get to the top, we might think of somebody like Jordan Belfort, the millionaire stock broker portrayed by Leonardo DiCaprio in the Wolf of Wall Street. And humility is probably not the word that comes to mind.",
+    "However, Belfort’s rise was followed by a fall (he ended up in jail). For those who want to reach the top and stay there, it may be best to stay humble."
+   ]
+  },
+  {
+   "role": "thesis",
+   "note": "Defines the key term (humility, in three parts) before arguing about it. A useful GRE move for vague words.",
+   "paras": [
+    "Humble leaders express their humility in three dimensions. They view themselves accurately and acknowledge their limitations. They show appreciation for their followers’ contributions. They are also open to ideas and feedback. When leaders show all three attributes, they are considered to be humble.",
+    "So how can humility help those who want to reach the top? We studied how humble leaders can become more promotable and found that they accomplish that by growing others in what is known as a “humility route”."
+   ]
+  },
+  {
+   "role": "reason",
+   "n": 1,
+   "note": "Reason 1: humble leaders grow other people, and that growth raises their own value and status.",
+   "paras": [
+    "Human capital theory suggests that employees’ value can be enhanced by investing in their knowledge, skills and abilities. It’s not only important for employees, it also creates value for organisations.",
+    "Using human capital theory, our research shows that humble leaders focus on the learning and growth of their followers. By doing so, they also create human capital value for themselves in the process.",
+    "Humble leaders tend to engage in more informal mentoring, and through that they gain influence and power in terms of promotability. They provide career guidance to their proteges and help them to prosper.",
+    "But at the same time, their engagement in learning also boosts their own human capital. In such a developmental relationship, humble leaders gain respect, prestige and prominence, and they gather a group of followers with high human capital.",
+    "This enhances their status in the organisation. It’s a win-win for leaders, their followers and the organisations they work for."
+   ]
+  },
+  {
+   "role": "example",
+   "note": "Evidence: a study of 610 leaders across 18 industries, then a one-line takeaway.",
+   "paras": [
+    "Our study used survey data from a sample of 610 leaders who worked in 18 industries and across 21 job functions. The leaders’ direct followers, peers, immediate bosses and superiors reported back on the leaders.",
+    "The measures in the survey included the leader’s humility, informal mentoring, status and promotability. We found that humble leaders earn higher status and enhanced promotability through engaging in mentoring behaviours.",
+    "So if you want to be more promotable, it may pay to stay humble."
+   ]
+  },
+  {
+   "role": "counter",
+   "head": "A more sustainable path to the top",
+   "note": "Asks the opponent's question out loud (“But why are some leaders so arrogant…?”), admits arrogance can bring quick wins, then shows it's unstable (Machiavelli).",
+   "paras": [
+    "But why are some leaders so arrogant if there is a “humility route” to success? A great deal of evidence shows that humble leaders outperform arrogant leaders. And yet, many leaders at every level have a hard time admitting mistakes, praising followers’ strengths and being teachable.",
+    "The arrogant, narcissistic, bullying and dominating Wolf of Wall Street stereotype may be the most common and immediate route to the top. After all, this sort of behaviour can lead to quick wins which are are easily noticed and glamorised, reinforcing the stereotype in popular culture and media.",
+    "But while this path can offer short-term gains, it often lacks stability. Even the famed Renaissance Italian political theorist Niccolo Machiavelli – a well-known figure of dominance strategy – ended up being tortured, imprisoned and then exiled."
+   ]
+  },
+  {
+   "role": "reason",
+   "n": 2,
+   "note": "Reason 2: humility's success is slower and less visible, but more lasting. Built on a direct contrast (“In contrast…”, “on the other hand”).",
+   "paras": [
+    "In contrast, humility offers a more stable and less visible route to success. Humble leaders typically achieve their status through fostering growth in others, engaging in mentoring, and creating a network of highly capable, loyal and enthusiastic followers.",
+    "This network in turn provides the humble leader with high status, leading to them being viewed favourably by superiors. But such an approach may not grab attention or fit the dramatic narratives preferred by media, making it less visible to the public.",
+    "The key difference lies in the nature of success each approach brings. Dominance may lead to a rapid ascent but is often accompanied by volatility.",
+    "Humility, on the other hand, cultivates a foundation of strong relationships and a positive reputation, leading to a more stable and enduring success. This explains why the Wolf of Wall Street stereotype persists, despite the proven benefits of humility in achieving long-term leadership success."
+   ]
+  },
+  {
+   "role": "conclusion",
+   "head": "How to foster humility",
+   "note": "Restates the thesis, then turns it into practical advice for individuals and organisations.",
+   "paras": [
+    "Expressing humility helps leaders earn career success as they increase human capital, which is vital to organisations. In recent years there has been a growing interest in humility in the workplace, particularly among leaders. It’s time to re-evaluate perceptions about the value of humility in leadership.",
+    "You can show more humility as you lead. You can evaluate your own limitations and be sensitive to them. You can try to admit them by saying, “This is something I could do better.”",
+    "You can also put your focus on the followers, acknowledge what they have done well and give them positive feedback. You can also be more open to feedback yourself and consider your followers’ ideas more.",
+    "There are a few ways that organisations can cultivate humility. They can build the perception that expressing humility is valued. They can also organise training programmes that develop humility in leaders and consider including humility as part of performance evaluations.",
+    "And lastly, they can encourage feedback on humble behaviours, promote informal mentoring and foster a culture of humility that centres on learning. That way, they can develop groups of employees who focus on the “humility route” to career success."
+   ]
+  }
+ ],
+ "shadow": [
+  {
+   "text": "However, Belfort’s rise was followed by a fall (he ended up in jail). For those who want to reach the top and stay there, it may be best to stay humble.",
+   "why": "Start with the opposing image, then flip it: “However, X's rise was followed by a fall.”"
+  },
+  {
+   "text": "But why are some leaders so arrogant if there is a “humility route” to success?",
+   "why": "Raise the objection as a question, then answer it. An easy way to start your counterargument paragraph."
+  },
+  {
+   "text": "But while this path can offer short-term gains, it often lacks stability.",
+   "why": "“While X can offer A, it often lacks B”: concede and rebut in one sentence."
+  },
+  {
+   "text": "Dominance may lead to a rapid ascent but is often accompanied by volatility.",
+   "why": "Short/long-term contrast. Reuse: “X may lead to …, but is often accompanied by …”."
+  }
+ ],
+ "prompt": "The best way to understand the character of a leader is to examine how that leader treats people with less power.",
+ "prompt_task": "Write a response in which you discuss the extent to which you agree or disagree with the statement and explain your reasoning for the position you take. In developing and supporting your position, you should consider ways in which the statement might or might not hold true and explain how these considerations shape your position.",
+ "prompt_source": "Practice prompt in ETS style",
+ "drill": "Write your counterargument paragraph only: open with the other side as a question (“But why…?”), admit what's true in it with a “While X can…, it often…” sentence, then answer it with one specific example. 15 minutes.",
+ "extra": []
+}
