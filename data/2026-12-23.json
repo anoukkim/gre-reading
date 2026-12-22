@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-23",
+ "theme": "History and progress",
+ "title": "Why history instruction is critical for combating online misinformation",
+ "author": "Lightning Jay, Binghamton University, State University of New York",
+ "source": "The Conversation",
+ "url": "https://theconversation.com/why-history-instruction-is-critical-for-combating-online-misinformation-248528",
+ "license": "CC BY-ND 4.0",
+ "published": "2025-03-19",
+ "words": 957,
+ "thesis": "Studying history protects people from misinformation, because knowing facts about the past is what makes you notice when something is wrong.",
+ "blocks": [
+  {
+   "role": "intro",
+   "note": "Hook: a direct question to the reader, then the common view (“teach critical thinking”).",
+   "paras": [
+    "Can you tell fact from fiction online? In a digital world, few questions are more important or more challenging.",
+    "For years, some commentators have called for K-12 teachers to take on fake news, media literacy, or online misinformation by doubling down on critical thinking. This push for schools to do a better job preparing young people to differentiate between low- and high-quality information often focuses on social studies classes."
+   ]
+  },
+  {
+   "role": "thesis",
+   "note": "Qualified thesis with a condition: history class helps, “but only if” we understand what critical thinking really is.",
+   "paras": [
+    "As an education researcher and former high school history teacher, I know that there’s both good and bad news about combating misinformation in the classroom. History class can cultivate critical thinking – but only if teachers and schools understand what critical thinking really means."
+   ]
+  },
+  {
+   "role": "counter",
+   "head": "Not just a ‘skill’",
+   "note": "“First, the bad news”: corrects a popular belief. Critical thinking isn't a general skill, and it doesn't transfer.",
+   "paras": [
+    "First, the bad news.",
+    "When people demand that schools teach critical thinking, it’s not always clear what they mean. Some might consider critical thinking a trait or capacity that teachers can encourage, like creativity or grit. They could believe that critical thinking is a mindset: a habit of being curious, skeptical and reflective. Or they might be referring to specific skills – for instance, that students should learn a set of steps to take to assess information online.",
+    "Unfortunately, cognitive science research has shown that critical thinking is not an abstract quality or practice that can be developed on its own. Cognitive scientists see critical thinking as a specific kind of reasoning that involves problem-solving and making sound judgments. It can be learned, but it relies on specific content knowledge and does not necessarily transfer between fields."
+   ]
+  },
+  {
+   "role": "example",
+   "note": "Example: chess masters. Their skill comes from deep knowledge of chess, and it doesn't make them better thinkers elsewhere.",
+   "paras": [
+    "Early studies on chess players and physicists in the 1970s and ’80s helped show how the kind of flexible and reflective cognition often called critical thinking is really a product of expertise. Chess masters, for instance, do not start out with innate talent. In most cases, they gain expertise by hours of thoughtfully playing the game. This deliberate practice helps them recognize patterns and think in novel ways about chess. Chess masters’ critical thinking is a product of learning, not a precursor.",
+    "Because critical thinking develops in specific contexts, it does not necessarily transfer to other types of problem-solving. For example, chess advocates might hope the game improves players’ intelligence, and studies do suggest learning chess may help elementary students with the kind of pattern recognition they need for early math lessons. However, research has found that being a great chess player does not make people better at other kinds of complex critical thinking."
+   ]
+  },
+  {
+   "role": "reason",
+   "n": 1,
+   "head": "Historical thinking",
+   "note": "Reason 1: history class teaches how to judge sources. Then it honestly admits a limit (historians did worse than fact-checkers).",
+   "paras": [
+    "Since context is key to critical thinking, learning to analyze information about current events likely requires knowledge about politics and history, as well as practice at scrutinizing sources. Fortunately, that is what social studies classes are for.",
+    "Social studies researchers often describe this kind of critical thinking as “historical thinking”: a way to evaluate evidence about the past and assess its reliability. My own research has shown that high school students can make relatively quick progress on some of the surface features of historical thinking, such as learning to check a text’s date and author. But the deep questioning involved in true historical thinking is much harder to learn.",
+    "Social studies classrooms can also build what researchers call “civic online reasoning.” Fact-checking is complex work. It is not enough to tell young people that they should be wary online, or to trust sites that end in “.org” instead of “.com.” Rather than learning general principles about online media, civic online reasoning teaches students specific skills for evaluating information about politics and social issues.",
+    "Still, learning to think like a historian does not necessarily prepare someone to be a skeptical news consumer. Indeed, a recent study found that professional historians performed worse than professional fact-checkers at identifying online misinformation. The misinformation tasks the historians struggled with focused on issues such as bullying or the minimum wage – areas where they possessed little expertise."
+   ]
+  },
+  {
+   "role": "reason",
+   "n": 2,
+   "head": "Powerful knowledge",
+   "note": "Reason 2, “the good news”: background knowledge is what triggers doubt. A strong image (“a key in the ignition”).",
+   "paras": [
+    "That’s where background knowledge comes in – and the good news is that social studies can build it. All literacy relies on what readers already know. For people wading through political information and news, knowledge about history and civics is like a key in the ignition for their analytical skills."
+   ]
+  },
+  {
+   "role": "example",
+   "note": "Concrete examples of false historical claims that only someone who knows history would catch.",
+   "paras": [
+    "Readers without much historical knowledge may miss clues that something isn’t right – signs that they need to scrutinize the source more closely. Political misinformation often weaponizes historical falsehoods, such as the debunked and recalled Christian nationalist book claiming that Thomas Jefferson did not believe in a separation of church and state, or claims that the nadir of African American life came during Reconstruction, not slavery. Those claims are extreme, but politicians and policymakers repeat them.",
+    "For someone who knows basic facts about American history, those claims won’t sit right. Background knowledge will trigger their skepticism and kick critical thinking into gear."
+   ]
+  },
+  {
+   "role": "conclusion",
+   "head": "Past, present, future",
+   "note": "Restates the thesis (“In short…”), raises the stakes (less class time, culture wars), and ends on past → future.",
+   "paras": [
+    "For this reason, the best approach to media literacy will come through teaching that fosters concrete skills alongside historical knowledge. In short, the new knowledge crisis points to the importance of the traditional social studies classroom.",
+    "But it’s a tenuous moment for history education. The Bush- and Obama-era emphasis on math and English testing resulted in decreased instructional time in history classes, particularly in elementary and middle schools. In one 2005 study, 27% of schools reported reducing social studies time in favor of subjects on state exams.",
+    "Now, history teachers are feeling heat from politically motivated culture wars over education that target teaching about racism and LGBTQ+ issues and that ban books from libraries and classrooms. Two-thirds of instructors say that they’ve limited classroom discussions about social and political topics.",
+    "Attempts to limit students’ knowledge about the past imperil their chances of being able to think critically about new information. These attacks are not just assaults on the history of the country; they are attempts to control its future."
+   ]
+  }
+ ],
+ "shadow": [
+  {
+   "text": "History class can cultivate critical thinking – but only if teachers and schools understand what critical thinking really means.",
+   "why": "A conditional thesis: “X can do Y – but only if Z.” Easy to qualify any GRE claim with this."
+  },
+  {
+   "text": "Chess masters’ critical thinking is a product of learning, not a precursor.",
+   "why": "“A is a product of X, not a precursor”: flips a common assumption about cause and effect."
+  },
+  {
+   "text": "Still, learning to think like a historian does not necessarily prepare someone to be a skeptical news consumer.",
+   "why": "Admitting a limit of your own side with “Still, … does not necessarily…” makes you sound fair."
+  },
+  {
+   "text": "These attacks are not just assaults on the history of the country; they are attempts to control its future.",
+   "why": "“Not just A; they are B”: widens the stakes in the final sentence."
+  }
+ ],
+ "prompt": "The main benefit of the study of history is to dispel the illusion that people living now are significantly different from people who lived in earlier times.",
+ "prompt_task": "Write a response in which you discuss the extent to which you agree or disagree with the statement and explain your reasoning for the position you take. In developing and supporting your position, you should consider ways in which the statement might or might not hold true and explain how these considerations shape your position.",
+ "prompt_source": "ETS Issue pool",
+ "drill": "Write an intro with a conditional thesis (“… but only if …”), then a body paragraph that uses one specific historical example and then admits one limit of your point with “Still, …”. 15 minutes.",
+ "extra": []
+}
