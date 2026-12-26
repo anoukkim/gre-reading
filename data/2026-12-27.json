@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-27",
+ "theme": "Education",
+ "title": "Should we ‘stream’ school students based on ability? New research suggests yes – but we need to be cautious",
+ "author": "Olivia Johnston (Edith Cowan University), Becky Taylor (UCL) and David Pomeroy (University of Canterbury)",
+ "source": "The Conversation",
+ "url": "https://theconversation.com/should-we-stream-school-students-based-on-ability-new-research-suggests-yes-but-we-need-to-be-cautious-284564",
+ "license": "CC BY-ND 4.0",
+ "published": "2026-06-07",
+ "words": 769,
+ "thesis": "New evidence favours streaming for some students, but schools should be cautious: it can widen gaps, and good teaching matters more.",
+ "blocks": [
+  {
+   "role": "intro",
+   "note": "Frames the debate as a question, gives local context, and previews the new evidence.",
+   "paras": [
+    "Educators have long debated whether students should be “streamed” – or organised into different classes based on their academic performance.",
+    "Is it better for students to be learning with students of a similar “ability”, or a mix?",
+    "In Australia, most high schools stream students according to their ability, especially for maths. Streaming can also occur in the primary years.",
+    "New research from the United Kingdom suggests streaming can help some students. What does this mean for Australian schools?"
+   ]
+  },
+  {
+   "role": "reason",
+   "n": 1,
+   "head": "Concerns about streaming",
+   "note": "Reason 1 against streaming: “ability” labels can favour privileged students.",
+   "paras": [
+    "Education researchers have been raising concerns about streaming for decades.",
+    "Some scholars argue seemingly objective ideas around ability unintentionally favour white, privileged students. Students from minority racial groups and disadvantaged backgrounds are more likely to find themselves in the lowest streams.",
+    "Research suggests a student’s natural “ability” may be less important for academic success than a student’s background, or their motivation and approach to learning"
+   ]
+  },
+  {
+   "role": "reason",
+   "n": 2,
+   "head": "What happens in the lower streams?",
+   "note": "Reason 2: lower streams get easier work, leading to a “vicious cycle” of low achievement and lost confidence. The cause-and-effect chain is spelled out.",
+   "paras": [
+    "Students streamed into “lower” groups often end up doing lower-level work and miss out on the challenges they would need to develop more advanced skills.",
+    "The intent of easier work might be to protect low-stream students from repeated experiences of failure. But research suggests students end up stuck in a vicious cycle of low achievement. They get fewer opportunities to extend themselves, so they don’t perform as well and continue to get fewer opportunities.",
+    "Streaming can also impact students’ self-confidence. Some researchers have linked being in a lower class with students experiencing shame and not enjoying school.",
+    "This means streaming can widen achievement gaps already linked to social class and race. This concern has spurred “de-streaming” movements in New Zealand and Ontario, Canada.",
+    "In Australia, some schools have stopped streaming in a bid to be more inclusive, but streaming is still the norm."
+   ]
+  },
+  {
+   "role": "counter",
+   "head": "A new UK study",
+   "note": "The strongest evidence on the other side, presented fairly with numbers: streaming helped high achievers and didn't harm others.",
+   "paras": [
+    "Despite these concerns, a new UK study, involving Becky Taylor, one of the authors of this article, has just found high-achieving maths students in England achieved better results when streamed.",
+    "The study examined the maths results and self-belief of students in years 7 and 8. It did this by comparing schools (which were matched for background and other demographic factors). This included 28 that used mixed-ability grouping and 69 that used streaming.",
+    "It found streaming Year 7–8 students was beneficial for higher-ability students. These students made three months’ more progress in schools that streamed students for maths that those that did not. Streaming also did not damage the results or self-belief of students from disadvantaged backgrounds.",
+    "In fact, this study found students who were not streamed made only one month less progress overall than students who were, after two years. Students with disadvantage and students with low prior achievement made similar amounts of progress regardless of how they were grouped.",
+    "These findings were surprising because they seem to contradict previous claims streaming can harm some students without benefiting others. This new study can and has been interpreted as showing streaming benefits some students while creating no harm to others."
+   ]
+  },
+  {
+   "role": "thesis",
+   "note": "“However…”: the writers' reading of the same evidence. Streaming still widens gaps.",
+   "paras": [
+    "However, the findings do reinforce previous research suggesting streaming is inequitable and widens achievement gaps. The new study found high-achieving students made much more progress than low-achieving students when streaming was used."
+   ]
+  },
+  {
+   "role": "example",
+   "head": "What are the lessons for Australia?",
+   "note": "Their key move: “But we need to be cautious.” Then four reasons the study may not generalise (teaching style, structure, context, subject).",
+   "paras": [
+    "Educators in Australia often look to the UK for policy and evidence in education. So they might interpret the latest findings as encouragement to stream students in Australia.",
+    "But we need to be cautious.",
+    "The teaching in most mixed classes in the study looked more like low-stream than high-stream teaching. There were no appropriate opportunities for extension. So the findings might not generalise to mixed classes that include challenging work.",
+    "Most examples of effective mixed “ability” maths teaching gives all students access to challenging, rigorous tasks, and teaches to the “top”.",
+    "The researchers also found a similar structure was widely used in all year 7 and 8 maths classes observed for the study. This involved teacher input, student practice, and a bit of feedback of the end. There was very little small-group work and almost no differentiation – where teachers vary their methods for different students’ needs. Research tells us small-group work and differentiation are important for helping students reach their potential.",
+    "Australia also has a different educational context. Many schools in the UK study were very large – Australia has many small rural and remote schools that can’t stream.",
+    "Finally, results also only cover streaming in mathematics, and it could be different for other subjects."
+   ]
+  },
+  {
+   "role": "conclusion",
+   "head": "What now?",
+   "note": "A qualified conclusion: it depends on the teaching. Notice how “done well or done poorly” refuses an all-or-nothing answer.",
+   "paras": [
+    "We encourage schools and policymakers to continue to approach streaming with caution.",
+    "Research still suggests streaming or mixed groupings can be done well or done poorly. It often comes down to the teaching – and whether schools keep evaluating how different students’ needs are being met."
+   ]
+  }
+ ],
+ "shadow": [
+  {
+   "text": "The intent of easier work might be to protect low-stream students from repeated experiences of failure. But research suggests students end up stuck in a vicious cycle of low achievement.",
+   "why": "Grant the good intention, then show the bad result: “The intent of X might be… But research suggests…”"
+  },
+  {
+   "text": "These findings were surprising because they seem to contradict previous claims streaming can harm some students without benefiting others.",
+   "why": "Treat evidence against you honestly. Saying it's surprising makes you sound fair."
+  },
+  {
+   "text": "But we need to be cautious.",
+   "why": "A six-word pivot that sets up the limits of the other side's evidence."
+  },
+  {
+   "text": "Research still suggests streaming or mixed groupings can be done well or done poorly. It often comes down to the teaching",
+   "why": "A qualified conclusion: “X can be done well or poorly. It often comes down to Y.” Graders reward this nuance."
+  }
+ ],
+ "prompt": "Educators should find out what students want included in the curriculum and then offer it to them.",
+ "prompt_task": "Write a response in which you discuss the extent to which you agree or disagree with the recommendation and explain your reasoning for the position you take. In developing and supporting your position, describe specific circumstances in which adopting the recommendation would or would not be advantageous and explain how these examples shape your position.",
+ "prompt_source": "ETS Issue pool",
+ "drill": "Write a body paragraph that presents the strongest evidence for the other side fairly, then turns with “But we need to be cautious” and gives two reasons that evidence has limits. Then a two-sentence qualified conclusion (“X can be done well or poorly. It comes down to…”). 15 minutes. Next Sunday (Jan 3) is a full 30-minute essay.",
+ "extra": []
+}
