@@ -1,0 +1,135 @@
+{
+ "date": "2027-01-02",
+ "theme": "History and progress",
+ "title": "How teaching the history of science can help equip students to face polarized times",
+ "author": "Cristiano Barbosa de Moura, Simon Fraser University",
+ "source": "The Conversation",
+ "url": "https://theconversation.com/how-teaching-the-history-of-science-can-help-equip-students-to-face-polarized-times-280332",
+ "license": "CC BY-ND 4.0",
+ "published": "2026-05-18",
+ "words": 1039,
+ "thesis": "Science teachers should use history to tackle controversial topics rather than avoid them, because it helps students judge evidence and resist misinformation.",
+ "blocks": [
+  {
+   "role": "intro",
+   "note": "Opens with the old advice (“stick to the science”) and says why it no longer works.",
+   "paras": [
+    "For decades, science educators have been encouraged to “stick to the science” and leave politics at the classroom door. But as disinformation spreads online and public trust in science seems to erode in some contexts, this advice is no longer realistic.",
+    "In Canada and elsewhere, science teachers face a challenge. Science is being questioned in varied ways, from social media videos to (sometimes convincing) messages in a larger cultural landscape of conspiratorial rhetoric emphasizing “what they don’t want you to know.”",
+    "From climate change denial to debates about vaccines, the classroom has become a front line in broader cultural battles amplified by individuals or groups via social media."
+   ]
+  },
+  {
+   "role": "thesis",
+   "note": "Thesis: history is one of science teachers' most powerful tools, backed by the writer's own research.",
+   "paras": [
+    "In this context, history may be one of the most powerful tools science teachers have to navigate sensitive issues, as research (including my own) has demonstrated.",
+    "My collaborative research project, funded by the Social Sciences and Humanities Research Council, is examining the question: “How do teachers teach science through history when the histories spark potentially heated sociopolitical debates?”"
+   ]
+  },
+  {
+   "role": "reason",
+   "n": 1,
+   "head": "Why history matters in science education",
+   "note": "Reason 1: learning how discoveries were made and revised shows how science works. Then: “However… has fallen short.”",
+   "paras": [
+    "For decades, research has shown students better understand how science works “behind the curtains” — what has been called “nature of science” — when they learn how discoveries were made, challenged and revised over time. Teaching students about the history of science has been a way to showcase the mechanisms of how knowledge is produced.",
+    "Some examples are understanding the role of evidence in proposing a theory or model or scientists’ arguments, disagreements and uncertainty when interpreting phenomena.",
+    "However, much of this past work on teaching the history of science in science education has fallen short. More can be done to address the social and political struggles that shaped science itself."
+   ]
+  },
+  {
+   "role": "example",
+   "head": "Science is intertwined with power",
+   "note": "Examples of science tangled with power (eugenics, women's erased work), given as a short list.",
+   "paras": [
+    "Today, educators acknowledge that history in science education is not just about facts and timelines. Historical examination reveals how science has been intertwined with race, gender, colonialism and power.",
+    "Examples abound and are increasingly known:",
+    "• Eugenics in the 19th century and beyond;",
+    "• Several cases of the “Matilda Effect” (when women’s contributions to science are erased);",
+    "• Analyses highlighting the asymmetries between groups when producing knowledge, or simply the pillage of ideas and natural resources from Indigenous communities around the world, among other examples.",
+    "These realities point to the need for a new engagement with the history of science in science education."
+   ]
+  },
+  {
+   "role": "reason",
+   "n": 2,
+   "head": "Distrust is being amplified",
+   "note": "Reason 2: some distrust is understandable, but bad actors exploit it, and silence lets misinformation thrive.",
+   "paras": [
+    "It’s understandable that some individuals or communities that have first-hand or historical experience of science being used to exploit or oppress them may now experience skepticism or distrust in scientific research and the scientific enterprise.",
+    "This said, we now face situations where some ill-intentioned people or anti-democratic agitators sow distrust in society, sometimes related to science — or blur debates in a way that the public cannot discern what good science looks like anymore.",
+    "The worst teachers can do is avoid this conversation in the classroom. Misinformation thrives in such environments.",
+    "The challenge is to go further than exploring how knowledge is produced, to explore the sociopolitical dynamics of science, as argued by many researchers recently.",
+    "This means, in part, navigating changing historical evidence and evolving interpretations of it — as well as uncovering the stories that have long gone untold.",
+    "It means identifying patterns of oppression and inequities that are intertwined with scientific research and its legacies."
+   ]
+  },
+  {
+   "role": "counter",
+   "head": "Teachers play a central role",
+   "note": "Concedes the real difficulties (“Of course…”): upset students, parents' pushback, charges of indoctrination. Then: “Yet teachers also find creative ways forward.”",
+   "paras": [
+    "Of course, bringing charged histories into the classroom is challenging. Addressing eugenics or the pillage of natural resources in the Global South may trigger students from related backgrounds, or students who have political empathy or solidarity with them.",
+    "Exploring Indigenous knowledge systems alongside western science can challenge the myth that science is purely a western creation. At the same time, this can risk pushback from some parents or administrators who think such content means teachers aren’t teaching science. Even worse, teachers can be accused of political indoctrination.",
+    "Yet teachers also find creative ways forward. Some use historical case studies of environmental degradation to frame discussions about how knowledge production and socio-political and moral elements are intertwined.",
+    "Others examine how corporations help shape scientific content or a scope of research, or draw on stories of women and racialized scientists to open conversations about equity and representation in STEM."
+   ]
+  },
+  {
+   "role": "reason",
+   "n": 3,
+   "head": "Historically situating today’s debates",
+   "note": "Reason 3: history gives distance, so students can discuss hot topics without feeling attacked, and learn that such fights are old.",
+   "paras": [
+    "A promising approach would be to understand how teachers who “go against the grain” do so in their classrooms and beyond school walls.",
+    "Sensitive topics sometimes spark discomfort, but using historical examples can also provide distance, allowing students to explore critically without feeling personally attacked. This offers teachers a rich tapestry to draw on when building historical accounts of science.",
+    "By situating today’s debates in a longer trajectory, teachers play a critical role helping students see that controversies around science are longstanding. Societies have always struggled to reconcile evidence with values.",
+    "Engaging with history helps science students understand that knowledge, power and identity are interconnected in the classroom and beyond. Students can then be prepared to be aware citizens who can evaluate misinformation, grasp the social aspects of scientific issues and engage in democratic discussions.",
+    "In a polarized society, this is critically needed. Whether dealing with pandemics, climate change or artificial intelligence, students will face conflicting claims through the media and at home.",
+    "Avoiding complex discussions in schools leaves young people unprepared to understand them."
+   ]
+  },
+  {
+   "role": "conclusion",
+   "head": "Renewed vision of science teaching",
+   "note": "Raises the stakes with “If… we risk…” vs “But if… we open…”, then practical steps, then a final warning.",
+   "paras": [
+    "The stakes are high. If science educators continue to portray that science is neutral and apolitical, we risk reinforcing the very divisions we hope to overcome.",
+    "But if we embrace history as a lens for teaching complex accounts of science, we open possibilities for more critical and socially relevant classrooms.",
+    "This means rethinking curricula, teacher education and support systems so that educators can confidently bring historical and sociopolitical perspectives into their teaching practice. It means valuing teachers as intellectuals who can adapt knowledge to their contexts, rather than reducing them to deliverers of neutral content.",
+    "Academic researchers have a pivotal role. They can develop partnerships with teachers, hear their voices and work together to develop teaching practices that are grounded in teachers’ own contexts.",
+    "Such efforts may also help build trust and social cohesion, starting by uniting universities and other educational institutions, overcoming the divisiveness that has taken hold in so many places across the world.",
+    "Simply reclaiming the importance of science (or “defending” it) will fall short of the stature and complexity of the challenge ahead of us."
+   ]
+  }
+ ],
+ "shadow": [
+  {
+   "text": "For decades, science educators have been encouraged to “stick to the science” and leave politics at the classroom door. But as disinformation spreads online and public trust in science seems to erode in some contexts, this advice is no longer realistic.",
+   "why": "Open with the conventional wisdom, then show why circumstances have changed."
+  },
+  {
+   "text": "The worst teachers can do is avoid this conversation in the classroom. Misinformation thrives in such environments.",
+   "why": "“The worst X can do is…” makes a strong claim, followed by a short reason."
+  },
+  {
+   "text": "By situating today’s debates in a longer trajectory, teachers play a critical role helping students see that controversies around science are longstanding.",
+   "why": "“By doing X, Y helps…”: links a method to its benefit in one sentence."
+  },
+  {
+   "text": "If science educators continue to portray that science is neutral and apolitical, we risk reinforcing the very divisions we hope to overcome.",
+   "why": "“If we continue to…, we risk…”: a consequence-based warning for conclusions."
+  }
+ ],
+ "prompt": "Some people believe that scientific discoveries have given us a much better understanding of the world around us. Others believe that science has revealed to us that the world is infinitely more complex than we ever realized.",
+ "prompt_task": "Write a response in which you discuss which view more closely aligns with your own position and explain your reasoning for the position you take. In developing and supporting your position, you should address both of the views presented.",
+ "prompt_source": "ETS Issue pool (two-views task)",
+ "drill": "Tomorrow is essay Sunday, so warm up today: spend 5 minutes writing a quick outline for this prompt (thesis plus 2 reasons with examples, plus the other side), then write only the intro. 10–15 minutes.",
+ "extra": [
+  {
+   "label": "Saturday model essay (ETS, score 5): notice what keeps it from a 6. Its vocabulary and sentence variety are strong, but its case for technology's benefits is thinner than its critique, and one example (violent video games) doesn't clearly connect to the prompt. Lesson: develop both sides evenly and keep every example tied to the task.",
+   "url": "https://www.ets.org/content/dam/ets-org/pdfs/gre/sample-issue-task.pdf"
+  }
+ ]
+}
